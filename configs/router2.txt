@@ -1,0 +1,32 @@
+! ============================================
+! Router2 - EIGRP Configuration
+! LAN: 192.168.3.0/24 (Gig0/0 - PC2)
+! WAN: 20.0.0.0/24 (Se0/1/1 - to Router1)
+! WAN: 30.0.0.0/24 (Se0/1/0 - to Router3)
+! ============================================
+
+en
+conf t
+
+int g0/0
+ ip add 192.168.3.1 255.255.255.0
+ no sh
+ex
+
+int s0/1/1
+ ip add 20.0.0.2 255.255.255.0
+ no sh
+ex
+
+int s0/1/0
+ ip add 30.0.0.1 255.255.255.0
+ no sh
+ex
+
+router eigrp 1
+ net 192.168.3.0
+ net 20.0.0.0
+ net 30.0.0.0
+ex
+
+do write

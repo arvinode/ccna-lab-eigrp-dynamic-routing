@@ -1,0 +1,7 @@
+PC End-Device IP Addressing
+============================
+
+PC0  -> IP: 192.168.1.2/24  GW: 192.168.1.1   (connected to Router0)
+PC1  -> IP: 192.168.2.2/24  GW: 192.168.2.1   (connected to Router1)
+PC2  -> IP: 192.168.3.2/24  GW: 192.168.3.1   (connected to Router2)
+PC3  -> IP: 192.168.4.2/24  GW: 192.168.4.1   (connected to Router3)
